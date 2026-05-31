@@ -1,0 +1,10 @@
+fastapi
+uvicorn
+pydantic
+paho-mqtt
+pymongo
+motor
+python-dotenv
+scikit-learn
+numpy
+pandas

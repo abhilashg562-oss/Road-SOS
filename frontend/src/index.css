@@ -1,0 +1,30 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  body {
+    @apply bg-sos-dark text-slate-200 antialiased;
+  }
+}
+
+.glass-panel {
+  @apply bg-sos-panel/60 backdrop-blur-md border border-slate-700/50 rounded-xl shadow-xl;
+}
+
+.glow-critical {
+  box-shadow: 0 0 15px theme('colors.sos-critical'), inset 0 0 10px theme('colors.sos-critical');
+}
+
+.animate-pulse-fast {
+  animation: pulse-fast 1s cubic-bezier(0.4, 0, 0.6, 1) infinite;
+}
+
+@keyframes pulse-fast {
+  0%, 100% {
+    opacity: 1;
+  }
+  50% {
+    opacity: .5;
+  }
+}
